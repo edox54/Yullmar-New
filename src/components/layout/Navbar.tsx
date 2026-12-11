@@ -18,7 +18,7 @@ export function Navbar() {
       <div className="bg-primary-700 text-white py-2 text-xs">
         <div className="container mx-auto px-4 lg:px-8 flex flex-col sm:flex-row justify-between items-center max-w-7xl">
           <div className="flex items-center space-x-4">
-            <span className="flex items-center"><MapPin className="w-3 h-3 mr-1" /> 11440 N. Kendall Drive, Miami, FL</span>
+            <span className="flex items-center"><MapPin className="w-3 h-3 mr-1" /> 8180 NW 36 St, Doral, FL</span>
           </div>
           <div className="flex items-center space-x-4 mt-2 sm:mt-0">
             <span className="flex items-center"><Phone className="w-3 h-3 mr-1" /> +1 305-746-1273</span>

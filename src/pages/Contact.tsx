@@ -97,9 +97,9 @@ export function Contact() {
                 {[
                   {
                     icon: <MapPin className="w-5 h-5 text-gold" />,
-                    title: "Oficina Principal (Miami)",
-                    content: "11440 N. Kendall Drive, Suite 401\nMiami, FL 33176",
-                    link: "https://maps.google.com/?q=11440+N.+Kendall+Drive,+Miami,+FL+33176",
+                    title: "Oficina Principal (Doral)",
+                    content: "8180 NW 36 St, Suite 406\nDoral, FL 33166",
+                    link: "https://maps.google.com/?q=8180+NW+36+St,+Doral,+FL+33166",
                     linkText: "Ver en Google Maps"
                   },
                   {
@@ -269,7 +269,7 @@ export function Contact() {
       <section className="h-[400px] w-full bg-gray-200 relative">
         <iframe 
           title="Oficina Yullmar"
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3595.666113840616!2d-80.38048632367622!3d25.6823330118671!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d9c12217c2f8d3%3A0x6b44766860ca3fc4!2s11440%20N%20Kendall%20Dr%20%23401%2C%20Miami%2C%20FL%2033176%2C%20USA!5e0!3m2!1sen!2s!4v1716335123456!5m2!1sen!2s" 
+          src="https://www.google.com/maps?q=8180+NW+36+St,+Doral,+FL+33166&output=embed" 
           className="w-full h-full border-0 absolute inset-0 mix-blend-luminosity hover:mix-blend-normal transition-all duration-700" 
           allowFullScreen 
           loading="lazy" 

@@ -65,7 +65,7 @@ export function Footer() {
             <ul className="space-y-4">
               <li className="flex items-start">
                 <MapPin className="h-5 w-5 mr-3 text-gold shrink-0 mt-0.5" />
-                <span className="text-gray-400">11440 N. Kendall Drive,<br />Suite 401<br />Miami, FL 33176</span>
+                <span className="text-gray-400">8180 NW 36 St,<br />Suite 406<br />Doral, FL 33166</span>
               </li>
               <li className="flex items-center">
                 <Phone className="h-5 w-5 mr-3 text-gold shrink-0" />
